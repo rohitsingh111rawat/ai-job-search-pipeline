@@ -1,0 +1,9 @@
+# Private working files: never commit these
+work/
+profile/application_answers.md
+sourcing/companies.txt
+sourcing/seen.json
+sourcing/latest.md
+__pycache__/
+*.pyc
+.claude/settings.local.json
