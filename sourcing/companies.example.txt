@@ -1,0 +1,23 @@
+# Company job boards read by scan.py. Copy this file to companies.txt and edit it.
+# One per line: ashby:<slug>, greenhouse:<slug> or lever:<slug>.
+# The slug is the last part of the board's address, for example
+# jobs.ashbyhq.com/<slug>, job-boards.greenhouse.io/<slug>, jobs.lever.co/<slug>.
+# The sourcing run adds new boards it meets. A slug that fails twice moves under "Dead", never deleted.
+
+# Greenhouse
+greenhouse:gitlab
+greenhouse:stripe
+greenhouse:wise
+greenhouse:brex
+greenhouse:mercury
+greenhouse:coinbase
+greenhouse:canonical
+
+# Lever
+lever:tala
+lever:drivetrain
+
+# Ashby
+# ashby:<slug>
+
+# Dead
