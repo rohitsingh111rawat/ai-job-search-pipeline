@@ -155,7 +155,7 @@ What I take from it, with small numbers:
 - It cannot log in, pass a captcha or make an account for you. Many big-firm forms stop there and wait for you.
 - It does not read LinkedIn or look people up in sales databases. Automating those can break the sites' terms and put your account at risk.
 - The first scan can be thin, depending on your country and field, until you add local company boards. It filters by title and place only, so a role asking for years you do not have is caught when Claude reads the posting, not before.
-- I have run it on Windows only. A GitHub check is included that runs the tests on Windows, macOS and Linux; the macOS and Linux results are untested until that check has run.
+- I have used it on Windows only. On every change, GitHub runs the tests on Windows (Python 3.9 and 3.13) and Linux (Python 3.13). macOS is untested.
 - It is not a Claude Code plugin yet: the rules live in the folder's `CLAUDE.md`, which a plugin cannot supply, so for now you download the folder.
 
 ## What is in the folder
