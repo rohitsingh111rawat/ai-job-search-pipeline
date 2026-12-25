@@ -1,25 +1,27 @@
-# The tracker Sheet
+# The tracker
 
-One Google Sheet is the single source of truth. Every run reads it first and writes what it did.
+The tracker is the single source of truth. Every run reads it first and writes what it did.
 
-## Tabs
+Keep it as plain CSV files in `tracker/` (the default) or as a Google Sheet. The columns are the same either way. `/setup` creates it for you. The exact layout lives in one place, `tools/tracker.py`; print it with `python tools/tracker.py layout`.
 
-| Tab | What it holds |
-|---|---|
-| Leads | One row per role or person contacted |
-| Daily Log | One row per run: date, counts, a note |
-| Settings | Targets, limits and modes (below) |
-| Email Style | Your voice: words to use, words to avoid, example emails |
-| Sources | Firms whose careers pages the morning run checks |
-| Learnings | What the weekly review proposes; you approve or reject |
+## Tabs (or files)
+
+| Tab | Local file | What it holds |
+|---|---|---|
+| Leads | `leads.csv` | One row per role or person contacted |
+| Daily Log | `daily_log.csv` | One row per run: date, counts, a note |
+| Settings | `settings.csv` | The safety switch, targets and limits |
+| Email Style | `email_style.csv` | Your voice: rules and example lines |
+| Sources | `sources.csv` | Firms whose careers pages the morning run checks |
+| Learnings | `learnings.csv` | What the weekly review proposes; you approve or reject |
 
 ## Leads columns
 
 | Col | Name | Notes |
 |---|---|---|
-| A | ID | L001, L002, ... |
+| A | ID | L001, L002, ... Never reused |
 | B | Date found | |
-| C | Channel | Company job board, Remote board, Cold email, Startup cold email, Portal |
+| C | Channel | Company job board, Remote job site, Startup cold email, Firm cold email, Portal |
 | D | Source detail | Which feed or page, and the date |
 | E | Company | |
 | F | Role | |
@@ -31,31 +33,39 @@ One Google Sheet is the single source of truth. Every run reads it first and wri
 | L | Contact email | Published or verified only |
 | M | Fit | 1 to 5 |
 | N | Status | New, Drafted, Sent, Applied, Replied, Interview, Rejected, Bounced, Closed, Offer |
-| O | Sent date | |
-| P | Reply date | |
-| Q | Gmail thread ID | Used to find replies |
-| R | Next follow-up | A formula. The pipeline never writes here. |
+| O | Sent date | yyyy-mm-dd |
+| P | Reply date | yyyy-mm-dd |
+| Q | Thread ID | The Gmail thread, used to find replies |
+| R | Next follow-up | A formula in the Sheet. No run writes here. Local files: `python tools/tracker.py due` |
 | S | Follow-ups sent | |
-| T | Notes | Email source, hook, holds, what the reply said |
+| T | Notes | "Email source: ...", the hook, holds, what the reply said |
 | U | Draft email | Starts with "Subject:" or "FOLLOW-UP" |
 
-A formula for column R, with a 4-working-day gap: `=IF(AND(N2="Sent",O2<>""),WORKDAY(O2,4),"")`
+## Settings
 
-## Settings rows
+| Setting | Starts as | Meaning |
+|---|---|---|
+| Approval mode | Manual | Manual: nothing is sent, no form is touched; everything waits as a draft. Auto: runs may send. |
+| Portal submit mode | Review | Review: forms wait for your Submit click. Auto counts only when Approval mode is Auto. |
+| Reply mode | Draft | Draft: every reply waits for you. Auto counts only when Approval mode is Auto. |
+| Pay floor | empty | Private. Used to choose roles, never quoted. |
+| Applications per sourcing run | 5 | A minimum, never a cap |
+| Cold emails per day | 5 | A minimum, never a cap |
+| Follow-up gap in working days | 4 | |
+| Maximum follow-ups per lead | 2 | |
+| Skip rules | empty | Years of experience, required qualifications, countries |
+| Blocked companies | empty | Never contacted |
+| Send-from address | empty | Your own address; the daily update goes here |
+| Review folder | empty | Optional Google Drive folder for the day's sent mail |
+| Runs scheduled | empty | The commands you have scheduled, for the nightly check |
 
-| Setting | Example |
-|---|---|
-| Pay floor (private, never quoted) | your number |
-| Approval mode | Manual or Auto |
-| Portal submit mode | Review or Auto |
-| Reply mode | Draft or Auto |
-| Applications per sourcing run (minimum) | 5 |
-| Cold emails per day (minimum) | 10 |
-| Follow-up gap in working days | 4 |
-| Maximum follow-ups per lead | 2 |
-| Skip rules | Years of experience, required qualifications, countries |
-| Blocked companies or senders | |
-| Send-from address | |
-| Review folder (Google Drive ID) | |
+Only you change the three modes. A value that is missing or misspelt is treated as the safe one.
 
-Start with Approval mode Manual, Portal submit mode Review and Reply mode Draft.
+## Useful commands for local files
+
+```
+python tools/tracker.py today     who is waiting for you, follow-ups due, drafts and forms ready
+python tools/tracker.py check     duplicate IDs, unknown statuses, an address with no source
+python tools/tracker.py due       follow-ups due today
+python tools/tracker.py summary   contacted, replied and interviews, by channel
+```
