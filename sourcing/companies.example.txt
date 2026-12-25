@@ -1,23 +1,59 @@
-# Company job boards read by scan.py. Copy this file to companies.txt and edit it.
-# One per line: ashby:<slug>, greenhouse:<slug> or lever:<slug>.
-# The slug is the last part of the board's address, for example
-# jobs.ashbyhq.com/<slug>, job-boards.greenhouse.io/<slug>, jobs.lever.co/<slug>.
-# The sourcing run adds new boards it meets. A slug that fails twice moves under "Dead", never deleted.
+# Company job boards the scanner reads. /setup copies this file to companies.txt and helps you make it yours.
+# One per line: ashby:<name>, greenhouse:<name> or lever:<name>.
+# The name is the last part of the board's address, for example
+#   jobs.ashbyhq.com/<name>     job-boards.greenhouse.io/<name>     jobs.lever.co/<name>
+# Test a board before you add it:   python sourcing/scan.py --check greenhouse:<name>
+#
+# This starter list is well-known public boards, each checked on 25 Dec 2026. They are large firms that
+# hire in many fields and countries, so the first run has something to read. Add companies that hire
+# where you live. Add new lines ABOVE the "# Dead" line: boards below it are kept for the record, not read.
 
 # Greenhouse
 greenhouse:gitlab
 greenhouse:stripe
-greenhouse:wise
-greenhouse:brex
-greenhouse:mercury
 greenhouse:coinbase
+greenhouse:databricks
+greenhouse:rubrik
+greenhouse:airbnb
 greenhouse:canonical
+greenhouse:mongodb
+greenhouse:okta
+greenhouse:datadog
+greenhouse:twilio
+greenhouse:elastic
+greenhouse:figma
+greenhouse:cloudflare
+greenhouse:dropbox
+greenhouse:monzo
+greenhouse:deliveroo
+greenhouse:gocardless
+greenhouse:grafanalabs
+greenhouse:affirm
+greenhouse:toast
+greenhouse:flexport
+greenhouse:groww
+greenhouse:razorpaysoftwareprivatelimited
+greenhouse:sumologic
 
 # Lever
-lever:tala
-lever:drivetrain
+lever:palantir
+lever:zeta
+lever:paytm
 
 # Ashby
-# ashby:<slug>
+ashby:ramp
+ashby:notion
+ashby:linear
+ashby:supabase
+ashby:openai
+ashby:airwallex
+ashby:elevenlabs
+ashby:cohere
+ashby:perplexity
+ashby:vanta
+ashby:oyster
+ashby:harvey
+ashby:zapier
+ashby:posthog
 
 # Dead
