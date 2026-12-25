@@ -1,0 +1,56 @@
+{
+ "_about": "INVENTED sample data. Every company, role and link here is made up. The shapes copy what the real public feeds return, so the demo and the tests run with no internet.",
+
+ "api.ashbyhq.com/posting-api/job-board/northwind": {"jobs": [
+  {"title": "Strategy & Operations Analyst", "location": "Bengaluru", "isRemote": false, "jobUrl": "https://jobs.example.com/northwind/1", "publishedAt": "2026-01-14T09:00:00.000+00:00", "compensation": {"compensationTierSummary": "INR 14L - 18L"}},
+  {"title": "Senior UX Researcher", "location": "Remote", "isRemote": true, "jobUrl": "https://jobs.example.com/northwind/2", "publishedAt": "2026-01-14T09:00:00.000+00:00"},
+  {"title": "Research Analyst", "location": "Remote", "isRemote": true, "jobUrl": "https://jobs.example.com/northwind/3", "publishedAt": "2026-01-13T09:00:00.000+00:00"},
+  {"title": "Sr. Analyst, Commissions", "location": "Remote", "secondaryLocations": [{"location": "North America"}], "isRemote": true, "jobUrl": "https://jobs.example.com/northwind/4", "publishedAt": "2026-01-14T09:00:00.000+00:00"},
+  {"title": "Software Engineer", "location": "Bengaluru", "isRemote": false, "jobUrl": "https://jobs.example.com/northwind/5", "publishedAt": "2026-01-14T09:00:00.000+00:00"}
+ ]},
+
+ "boards-api.greenhouse.io/v1/boards/harborledger/jobs": {"jobs": [
+  {"title": "Financial Analyst", "location": {"name": "Remote - APAC"}, "absolute_url": "https://jobs.example.com/harborledger/1", "first_published": "2026-01-14T10:00:00-05:00"},
+  {"title": "HR Generalist", "location": {"name": "Mumbai"}, "absolute_url": "https://jobs.example.com/harborledger/2", "first_published": "2026-01-14T10:00:00-05:00"},
+  {"title": "Investment Associate", "location": {"name": "New York, NY"}, "absolute_url": "https://jobs.example.com/harborledger/3", "first_published": "2026-01-14T10:00:00-05:00"},
+  {"title": "Finance Associate", "location": {"name": "Remote - US"}, "absolute_url": "https://jobs.example.com/harborledger/4", "first_published": "2026-01-14T10:00:00-05:00"},
+  {"title": "Strategy Analyst", "location": {"name": "Remote - Southeast Asia"}, "absolute_url": "https://jobs.example.com/harborledger/5", "first_published": "2026-01-14T10:00:00-05:00"},
+  {"title": "Data Analyst", "location": {"name": "Pune, India"}, "absolute_url": "https://jobs.example.com/harborledger/6", "first_published": "2026-01-14T10:00:00-05:00"}
+ ]},
+
+ "api.lever.co/v0/postings/pinecrest": [
+  {"text": "Chief of Staff", "categories": {"location": "Remote"}, "workplaceType": "remote", "hostedUrl": "https://jobs.example.com/pinecrest/1", "createdAt": 1768384800000},
+  {"text": "Business Operations Associate", "categories": {"location": "London"}, "workplaceType": "onsite", "hostedUrl": "https://jobs.example.com/pinecrest/2", "createdAt": 1768384800000},
+  {"text": "Founder's Office Associate", "categories": {"location": "Mumbai"}, "workplaceType": "hybrid", "hostedUrl": "https://jobs.example.com/pinecrest/3", "createdAt": 1761955200000}
+ ],
+
+ "weworkremotely.com/remote-jobs.rss": "<?xml version=\"1.0\"?><rss version=\"2.0\"><channel><item><title>Lumen Freight: Pricing Analyst</title><region>Anywhere in the World</region><link>https://jobs.example.com/lumen/1</link><pubDate>Wed, 14 Jan 2026 08:00:00 +0000</pubDate></item><item><title>Kestrel Health: Junior Data Analyst</title><region>Europe Only</region><link>https://jobs.example.com/kestrel/1</link><pubDate>Wed, 14 Jan 2026 08:00:00 +0000</pubDate></item></channel></rss>",
+
+ "remotive.com/api/remote-jobs": {"jobs": [
+  {"company_name": "Orchard Pay", "title": "Revenue Operations Analyst", "candidate_required_location": "Worldwide", "url": "https://jobs.example.com/orchard/1", "publication_date": "2026-01-13T12:00:00", "salary": "USD 30k - 40k"},
+  {"company_name": "Orchard Pay", "title": "Content Marketing Associate", "candidate_required_location": "India", "url": "https://jobs.example.com/orchard/2", "publication_date": "2026-01-13T12:00:00"},
+  {"company_name": "Bluefin Studio", "title": "Marketing Associate", "candidate_required_location": "USA Only", "url": "https://jobs.example.com/bluefin/1", "publication_date": "2026-01-13T12:00:00"}
+ ]},
+
+ "remoteok.com/api": [
+  {"legal": "Invented sample. The real feed also starts with a notice like this one."},
+  {"company": "Quillstone", "position": "Data Analyst", "location": "Worldwide", "url": "https://jobs.example.com/quillstone/1", "date": "2026-01-14T06:00:00+00:00", "salary_min": 25000, "salary_max": 40000},
+  {"company": "Quillstone", "position": "Backend Engineer", "location": "", "url": "https://jobs.example.com/quillstone/2", "date": "2026-01-14T06:00:00+00:00"}
+ ],
+
+ "himalayas.app/jobs/api?limit=20&offset=0": {"jobs": [
+  {"companyName": "Marrow Grid", "title": "Junior Software Engineer", "locationRestrictions": ["India"], "applicationLink": "https://jobs.example.com/marrow/1", "pubDate": 1768384800},
+  {"companyName": "Marrow Grid", "title": "Product Analyst", "locationRestrictions": ["United States", "Canada"], "applicationLink": "https://jobs.example.com/marrow/2", "pubDate": 1768384800},
+  {"companyName": "Marrow Grid", "title": "Growth Marketing Associate", "locationRestrictions": [], "applicationLink": "https://jobs.example.com/marrow/3", "pubDate": 1768384800}
+ ]},
+ "himalayas.app/jobs/api": {"jobs": []},
+
+ "tags=story,author_whoishiring": {"hits": [
+  {"objectID": "9000001", "title": "Ask HN: Who is hiring? (January 2026)"}
+ ]},
+ "tags=comment,story_9000001": {"hits": [
+  {"objectID": "9000002", "parent_id": 9000001, "created_at": "2026-01-14T15:00:00Z", "comment_text": "Tidewater AI | Founding Analyst and Chief of Staff | Remote (worldwide) | Full-time<p>We are six people building forecasting tools. Join us."},
+  {"objectID": "9000003", "parent_id": 9000001, "created_at": "2026-01-14T15:00:00Z", "comment_text": "Cobalt Ridge | Financial Analyst | Remote (US only) | Full-time<p>You must live in the United States."},
+  {"objectID": "9000004", "parent_id": 9000002, "created_at": "2026-01-14T16:00:00Z", "comment_text": "Is the chief of staff role remote for Europe too?"}
+ ]}
+}
