@@ -1,9 +1,14 @@
-# Private working files: never commit these
+# Your private files: never commit these
 work/
+tracker/
+profile/my_facts.md
 profile/application_answers.md
+sourcing/settings.ini
 sourcing/companies.txt
 sourcing/seen.json
 sourcing/latest.md
+sourcing/feed_health.json
+demo/out/
 __pycache__/
 *.pyc
 .claude/settings.local.json
