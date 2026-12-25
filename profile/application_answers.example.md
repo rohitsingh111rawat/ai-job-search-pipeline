@@ -25,7 +25,8 @@ Copy this file to `application_answers.md` and fill it in. That copy is ignored 
 
 ## Pay
 - Last pay:
-- Expected pay rule: research the firm and role first; quote the top of the reported range; never below last pay. Note the sources in Leads.
+- Last pay may be given: only where a form makes it mandatory / always (choose one)
+- Expected pay rule: your own rule here. The pipeline researches the firm and role before any figure is given, and notes its sources.
 
 ## Reusable written answers
 - Why this field (80 words):
